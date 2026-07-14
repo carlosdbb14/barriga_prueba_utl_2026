@@ -1,0 +1,722 @@
+[
+  {
+    "municipio": "TUNJA",
+    "resultados": [
+      {
+        "mesa": 1,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 150
+      },
+      {
+        "mesa": 1,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 10
+      },
+      {
+        "mesa": 1,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 22
+      },
+      {
+        "mesa": 1,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 22
+      },
+      {
+        "mesa": 1,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 30
+      },
+      {
+        "mesa": 2,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 24
+      },
+      {
+        "mesa": 2,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 21
+      },
+      {
+        "mesa": 2,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 6
+      },
+      {
+        "mesa": 2,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 6
+      },
+      {
+        "mesa": 2,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 40
+      },
+      {
+        "mesa": 3,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 46
+      },
+      {
+        "mesa": 3,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 33
+      },
+      {
+        "mesa": 3,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 9
+      },
+      {
+        "mesa": 3,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 42
+      },
+      {
+        "mesa": 3,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 32
+      },
+      {
+        "mesa": 4,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 10
+      },
+      {
+        "mesa": 4,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 37
+      },
+      {
+        "mesa": 4,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 22
+      },
+      {
+        "mesa": 4,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 40
+      },
+      {
+        "mesa": 4,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 25
+      },
+      {
+        "mesa": 5,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 24
+      },
+      {
+        "mesa": 5,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 39
+      },
+      {
+        "mesa": 5,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 23
+      },
+      {
+        "mesa": 5,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 19
+      },
+      {
+        "mesa": 5,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 18
+      }
+    ]
+  },
+  {
+    "municipio": "PAIPA",
+    "resultados": [
+      {
+        "mesa": 1,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 150
+      },
+      {
+        "mesa": 1,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 10
+      },
+      {
+        "mesa": 1,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 17
+      },
+      {
+        "mesa": 1,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 35
+      },
+      {
+        "mesa": 1,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 13
+      },
+      {
+        "mesa": 2,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 19
+      },
+      {
+        "mesa": 2,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 11
+      },
+      {
+        "mesa": 2,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 22
+      },
+      {
+        "mesa": 2,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 9
+      },
+      {
+        "mesa": 2,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 43
+      },
+      {
+        "mesa": 3,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 6
+      },
+      {
+        "mesa": 3,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 35
+      },
+      {
+        "mesa": 3,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 42
+      },
+      {
+        "mesa": 3,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 9
+      },
+      {
+        "mesa": 3,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 12
+      },
+      {
+        "mesa": 4,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 7
+      },
+      {
+        "mesa": 4,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 39
+      },
+      {
+        "mesa": 4,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 7
+      },
+      {
+        "mesa": 4,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 10
+      },
+      {
+        "mesa": 4,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 28
+      },
+      {
+        "mesa": 5,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 28
+      },
+      {
+        "mesa": 5,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 45
+      },
+      {
+        "mesa": 5,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 9
+      },
+      {
+        "mesa": 5,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 34
+      },
+      {
+        "mesa": 5,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 25
+      }
+    ]
+  },
+  {
+    "municipio": "SOGAMOSO",
+    "resultados": [
+      {
+        "mesa": 1,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 150
+      },
+      {
+        "mesa": 1,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 10
+      },
+      {
+        "mesa": 1,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 31
+      },
+      {
+        "mesa": 1,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 43
+      },
+      {
+        "mesa": 1,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 6
+      },
+      {
+        "mesa": 2,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 15
+      },
+      {
+        "mesa": 2,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 47
+      },
+      {
+        "mesa": 2,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 17
+      },
+      {
+        "mesa": 2,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 12
+      },
+      {
+        "mesa": 2,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 27
+      },
+      {
+        "mesa": 3,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 45
+      },
+      {
+        "mesa": 3,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 20
+      },
+      {
+        "mesa": 3,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 27
+      },
+      {
+        "mesa": 3,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 42
+      },
+      {
+        "mesa": 3,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 6
+      },
+      {
+        "mesa": 4,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 11
+      },
+      {
+        "mesa": 4,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 6
+      },
+      {
+        "mesa": 4,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 16
+      },
+      {
+        "mesa": 4,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 14
+      },
+      {
+        "mesa": 4,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 47
+      },
+      {
+        "mesa": 5,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 49
+      },
+      {
+        "mesa": 5,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 32
+      },
+      {
+        "mesa": 5,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 43
+      },
+      {
+        "mesa": 5,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 46
+      },
+      {
+        "mesa": 5,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 19
+      }
+    ]
+  },
+  {
+    "municipio": "DUITAMA",
+    "resultados": [
+      {
+        "mesa": 1,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 150
+      },
+      {
+        "mesa": 1,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 10
+      },
+      {
+        "mesa": 1,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 34
+      },
+      {
+        "mesa": 1,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 9
+      },
+      {
+        "mesa": 1,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 44
+      },
+      {
+        "mesa": 2,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 15
+      },
+      {
+        "mesa": 2,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 21
+      },
+      {
+        "mesa": 2,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 26
+      },
+      {
+        "mesa": 2,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 23
+      },
+      {
+        "mesa": 2,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 13
+      },
+      {
+        "mesa": 3,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 12
+      },
+      {
+        "mesa": 3,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 19
+      },
+      {
+        "mesa": 3,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 20
+      },
+      {
+        "mesa": 3,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 17
+      },
+      {
+        "mesa": 3,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 39
+      },
+      {
+        "mesa": 4,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 37
+      },
+      {
+        "mesa": 4,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 9
+      },
+      {
+        "mesa": 4,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 45
+      },
+      {
+        "mesa": 4,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 46
+      },
+      {
+        "mesa": 4,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 21
+      },
+      {
+        "mesa": 5,
+        "candidato": "JUÁN PÉREZ ",
+        "partido_id": 5,
+        "corporacion": "CAMARA",
+        "votos": 9
+      },
+      {
+        "mesa": 5,
+        "candidato": " MARÍA GÓMEZ",
+        "partido_id": 57,
+        "corporacion": "SENADO",
+        "votos": 13
+      },
+      {
+        "mesa": 5,
+        "candidato": "CARLOS RUIZ",
+        "partido_id": 87,
+        "corporacion": "CAMARA",
+        "votos": 42
+      },
+      {
+        "mesa": 5,
+        "candidato": "ANA LÓPEZ",
+        "partido_id": 92,
+        "corporacion": "SENADO",
+        "votos": 26
+      },
+      {
+        "mesa": 5,
+        "candidato": "LUIS DIAZ",
+        "partido_id": 10,
+        "corporacion": "SENADO",
+        "votos": 21
+      }
+    ]
+  }
+]

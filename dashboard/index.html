@@ -1,0 +1,35 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Dashboard Electoral</title>
+        <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+        <style>
+            body { font-family: sans-serif; transition: 0.3s; padding: 20px; }
+            .dark-mode { background: #121212; color: white; }
+            .card { background: #eee; padding: 15px; border-radius: 10px; margin-bottom: 20px; }
+            button { padding: 10px; cursor: pointer; }
+        </style>
+    </head>
+    <body>
+        <h1>Dashboard UTL 2026</h1>
+        <button onclick="document.body.classList.toggle('dark-mode')">Dark Mode</button>
+        <button onclick="downloadCSV()">Descargar CSV</button>
+        
+        <div id="grafico" class="card"></div>
+
+        <script>
+            const data = [{ x: ['DUITAMA', 'PAIPA', 'SOGAMOSO', 'TUNJA'], y: [721, 665, 781, 750], type: 'bar', marker: {color: '#007C34'} }];
+            Plotly.newPlot('grafico', data, { title: 'Votos Totales por Municipio' });
+
+            function downloadCSV() {
+                const csv = "Municipio,Votos\n" + ['DUITAMA', 'PAIPA', 'SOGAMOSO', 'TUNJA'].map((m, i) => m + "," + [721, 665, 781, 750][i]).join("\n");
+                const blob = new Blob([csv], { type: 'text/csv' });
+                const url = window.URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url; a.download = 'datos.csv'; a.click();
+            }
+        </script>
+    </body>
+    </html>
+    
